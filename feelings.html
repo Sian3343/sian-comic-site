@@ -124,6 +124,26 @@
       max-height: 90%;
       border-radius: 8px;
     }
+      
+      .feelings-link {
+      text-align: center;
+      margin-top: 2em;
+    }
+
+    .feelings-link a {
+      display: inline-block;
+      background-color: #a170bd;
+      color: white;
+      text-decoration: none;
+      padding: 0.6em 1.5em;
+      border-radius: 8px;
+      font-size: 1.1em;
+      transition: 0.3s;
+    }
+
+    .feelings-link a:hover {
+      background-color: #874ca4;
+    }         
 
     @media (max-width: 768px) {
       body {
@@ -162,11 +182,9 @@
 
           alt="Sian 的 Logo" style="width: 138px; height: 69px;"> </div>
       <h2>選單 Menu</h2>
-      <a href="index.html">🏠&nbsp;首頁 / Home</a> 
-      <a href="about.html">👩&nbsp;關於我 / About Me</a> 
-      <a href="comics.html">🎨&nbsp;漫畫作品 / Comics</a>
-      <a href="feelings2.html">🖼️&nbsp;心語 / Mood</a> 
-      <a href="feelings-en.html">🖼️&nbsp;Mood(English)</a>
+      <a href="index.html">🏠&nbsp;首頁 / Home</a> <a href="about.html">👩&nbsp;關
+        於我 / About Me</a> <a href="comics.html">🎨&nbsp;漫畫作品 / Comics</a> <a href="feelings2.html">🖼
+        ️&nbsp;心語 / Mood</a> <a href="feelings-en.html">🖼️&nbsp;Mood(English)</a>
       <hr>
       <h2>Facebook</h2>
       <a href="https://www.facebook.com/profile.php?id=61577391951909" target="_blank"
@@ -182,9 +200,15 @@
       <h1>🖌️ 心情畫簿 Moodbook<br>
         Part 1</h1>
       <p>這裡收錄了我在不同情緒狀態下的插畫作品，也許不是最完美，但都是真實的情感流露。</p>
-      <div class="gallery" id="gallery"></div>
-      <div class="pagination" id="pagination"></div>
-      <footer>© 2025 Sian | 心情畫簿</footer>
+      <section id="feelings">
+        <div class="feelings-link"> <a href="feelings2.html">點我進入🖌️ &nbsp;Part
+            2 →</a> </div>
+        <br>
+        <p></p>
+        <div class="gallery" id="gallery"></div>
+        <div class="pagination" id="pagination"></div>
+        <footer>© 2025 Sian | 心情畫簿</footer>
+      </section>
     </main>
     <!-- Lightbox 彈出圖 -->
     <div class="lightbox-overlay" id="lightbox"> <img src="" alt="放大圖片" id="lightbox-img">
@@ -257,8 +281,7 @@
     };
   </script>
     <!-- 在<body>標籤下新增以下內容 -->
-    <!-- 這是往上和往下按鈕 -->
-    <button id="scroll-up" class="scroll-button" onclick="scrollPage('up')">↑</button>
+    <!-- 這是往上和往下按鈕 --> <button id="scroll-up" class="scroll-button" onclick="scrollPage('up')">↑</button>
     <button id="scroll-down" class="scroll-button" onclick="scrollPage('down')">↓</button>
     <script>
   // 收回選單功能
@@ -280,8 +303,7 @@
       window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' }); // 平滑滾到最下面
     }
   }
-</script>
-    <style>
+</script> <style>
   /* 按鈕的樣式 */
   .scroll-button {
     position: fixed;
